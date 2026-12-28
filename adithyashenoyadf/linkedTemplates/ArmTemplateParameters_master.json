@@ -1,0 +1,36 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adithyashenoyadf"
+		},
+		"ls_syn_prj_adls_accountKey": {
+			"value": ""
+		},
+		"ls_syn_project_password": {
+			"value": ""
+		},
+		"ls_syn_prj_adls_properties_typeProperties_url": {
+			"value": "https://adithyashenoyadls.dfs.core.windows.net/"
+		},
+		"ls_syn_project_properties_typeProperties_server": {
+			"value": "DESKTOP-AJ1BGHJ\\SQLEXPRESS"
+		},
+		"ls_syn_project_properties_typeProperties_database": {
+			"value": "AdventureWorksLT2025"
+		},
+		"ls_syn_project_properties_typeProperties_userName": {
+			"value": "adi"
+		},
+		"ls_syn_project_akv_properties_typeProperties_baseUrl": {
+			"value": "https://adi-project-key.vault.azure.net/"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
