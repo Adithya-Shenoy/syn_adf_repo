@@ -1,0 +1,10 @@
+{
+	"name": "ls_syn_project_akv",
+	"properties": {
+		"annotations": [],
+		"type": "AzureKeyVault",
+		"typeProperties": {
+			"baseUrl": "https://adi-project-key.vault.azure.net/"
+		}
+	}
+}
