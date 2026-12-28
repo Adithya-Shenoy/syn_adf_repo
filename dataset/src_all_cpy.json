@@ -1,0 +1,12 @@
+{
+	"name": "src_all_cpy",
+	"properties": {
+		"linkedServiceName": {
+			"referenceName": "ls_syn_project",
+			"type": "LinkedServiceReference"
+		},
+		"annotations": [],
+		"type": "SqlServerTable",
+		"schema": []
+	}
+}
