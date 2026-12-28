@@ -1,0 +1,16 @@
+{
+	"name": "adithyashenoyadf",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "northeurope",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "3d0b3d02-6bd4-4bb4-bfbf-5c8e4b94a287",
+		"tenantId": "fa50c835-301a-446e-b212-ee6239553ef0"
+	}
+}
